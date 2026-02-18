@@ -4,3 +4,4 @@
 echo "Type your name to introduce yourself"
 read name
 echo "Hello, $name!"
+echo "Nice to meet you, $name!"
