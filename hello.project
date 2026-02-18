@@ -1,0 +1,6 @@
+#! /bin/bash
+
+# this script simply says hello to a user
+echo "Type your name to introduce yourself"
+read name
+echo "Hello, $name!"
